@@ -1,0 +1,52 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<title>buton</title>
+</head>
+<body>
+	<a href="https://www.google.com">
+	<button>tıklama</button>
+	</a>
+</body>
+</html> 
+//bu hali tklayınca web sayfasına yönlendirilmiş versiyon
+-->
+<!-- CSS'li hali de alttaki; -->
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<title>Buton</title>
+</head>
+<body>
+	<a href="https://www.fgotr.com/">
+	<button style="background-color: blueviolet;
+	color: aliceblue; border-radius: 10px;"
+	>FGOTR</button>
+	</a>
+</body>
+</html> -->
+
+<!-- bgcolor butonun arka plan rengi, color butondaki yazı rengi, border-radius da butonu köşesinin ovalliği -->
+<!-- üstteki CSS kullanılmış hali, altta ise javascriptin ufaktan girecek hali; -->
+
+<!DOCTYPE html>
+<html>
+<head>
+	<title>BUTON</title>
+</head>
+<body>
+	<button onclick="tikla()" style="background-color: darkmagenta;
+	color: aliceblue; border-radius: 10px;" 
+	>WİKİ</button>
+
+	<p id="yazi">Butona BAS!!</p>
+	<script>
+		function tikla()
+		{
+			document.getElementById("yazi").innerHTML="Butona Bastınız!"
+		}
+	</script>
+</body>
+</html>
